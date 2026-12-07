@@ -25,7 +25,7 @@ jobs:
           python-version: '3.11'
 
       - name: Instalar bibliotecas
-        run: pip install requests kaggle
+        run: pip install requests kaggle six
 
       - name: Executar script extrator de dados
         env:
